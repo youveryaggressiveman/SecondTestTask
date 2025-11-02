@@ -1,0 +1,126 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\andre\\OneDrive\\Desktop\\db_proj\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2A0D32CF-2DD0-40AC-8B03-65FE89E70612}|db_proj\\db_proj.csproj|c:\\users\\andre\\onedrive\\desktop\\db_proj\\db_proj\\entity\\data\\usipcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A0D32CF-2DD0-40AC-8B03-65FE89E70612}|db_proj\\db_proj.csproj|solutionrelative:db_proj\\entity\\data\\usipcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A0D32CF-2DD0-40AC-8B03-65FE89E70612}|db_proj\\db_proj.csproj|c:\\users\\andre\\onedrive\\desktop\\db_proj\\db_proj\\core\\iputils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A0D32CF-2DD0-40AC-8B03-65FE89E70612}|db_proj\\db_proj.csproj|solutionrelative:db_proj\\core\\iputils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A0D32CF-2DD0-40AC-8B03-65FE89E70612}|db_proj\\db_proj.csproj|c:\\users\\andre\\onedrive\\desktop\\db_proj\\db_proj\\core\\dbmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A0D32CF-2DD0-40AC-8B03-65FE89E70612}|db_proj\\db_proj.csproj|solutionrelative:db_proj\\core\\dbmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A0D32CF-2DD0-40AC-8B03-65FE89E70612}|db_proj\\db_proj.csproj|c:\\users\\andre\\onedrive\\desktop\\db_proj\\db_proj\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A0D32CF-2DD0-40AC-8B03-65FE89E70612}|db_proj\\db_proj.csproj|solutionrelative:db_proj\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A0D32CF-2DD0-40AC-8B03-65FE89E70612}|db_proj\\db_proj.csproj|c:\\users\\andre\\onedrive\\desktop\\db_proj\\db_proj\\model\\customipinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A0D32CF-2DD0-40AC-8B03-65FE89E70612}|db_proj\\db_proj.csproj|solutionrelative:db_proj\\model\\customipinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A0D32CF-2DD0-40AC-8B03-65FE89E70612}|db_proj\\db_proj.csproj|c:\\users\\andre\\onedrive\\desktop\\db_proj\\db_proj\\entity\\models\\ipinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A0D32CF-2DD0-40AC-8B03-65FE89E70612}|db_proj\\db_proj.csproj|solutionrelative:db_proj\\entity\\models\\ipinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IpUtils.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\OneDrive\\Desktop\\db_proj\\db_proj\\Core\\IpUtils.cs",
+              "RelativeDocumentMoniker": "db_proj\\Core\\IpUtils.cs",
+              "ToolTip": "C:\\Users\\andre\\OneDrive\\Desktop\\db_proj\\db_proj\\Core\\IpUtils.cs",
+              "RelativeToolTip": "db_proj\\Core\\IpUtils.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwD8AAABnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T11:59:12.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IpInfo.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\OneDrive\\Desktop\\db_proj\\db_proj\\Entity\\Models\\IpInfo.cs",
+              "RelativeDocumentMoniker": "db_proj\\Entity\\Models\\IpInfo.cs",
+              "ToolTip": "C:\\Users\\andre\\OneDrive\\Desktop\\db_proj\\db_proj\\Entity\\Models\\IpInfo.cs",
+              "RelativeToolTip": "db_proj\\Entity\\Models\\IpInfo.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAowBsAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T11:22:10.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsIpContext.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\OneDrive\\Desktop\\db_proj\\db_proj\\Entity\\Data\\UsIpContext.cs",
+              "RelativeDocumentMoniker": "db_proj\\Entity\\Data\\UsIpContext.cs",
+              "ToolTip": "C:\\Users\\andre\\OneDrive\\Desktop\\db_proj\\db_proj\\Entity\\Data\\UsIpContext.cs",
+              "RelativeToolTip": "db_proj\\Entity\\Data\\UsIpContext.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAIwEMAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T11:22:06.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CustomIpInfo.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\OneDrive\\Desktop\\db_proj\\db_proj\\Model\\CustomIpInfo.cs",
+              "RelativeDocumentMoniker": "db_proj\\Model\\CustomIpInfo.cs",
+              "ToolTip": "C:\\Users\\andre\\OneDrive\\Desktop\\db_proj\\db_proj\\Model\\CustomIpInfo.cs",
+              "RelativeToolTip": "db_proj\\Model\\CustomIpInfo.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA1wA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T11:11:35.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DbManager.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\OneDrive\\Desktop\\db_proj\\db_proj\\Core\\DbManager.cs",
+              "RelativeDocumentMoniker": "db_proj\\Core\\DbManager.cs",
+              "ToolTip": "C:\\Users\\andre\\OneDrive\\Desktop\\db_proj\\db_proj\\Core\\DbManager.cs",
+              "RelativeToolTip": "db_proj\\Core\\DbManager.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAkwBcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T10:48:36.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\OneDrive\\Desktop\\db_proj\\db_proj\\Program.cs",
+              "RelativeDocumentMoniker": "db_proj\\Program.cs",
+              "ToolTip": "C:\\Users\\andre\\OneDrive\\Desktop\\db_proj\\db_proj\\Program.cs",
+              "RelativeToolTip": "db_proj\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBkAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T10:22:33.671Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
